@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.3.14"
+  version: "3.3.16"
 
 package:
   name: pyrobotiqgripper
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pyrobotiqgripper/pyrobotiqgripper-${{ version }}.tar.gz
-  sha256: 1e136c23fa1413a92207407c92514643794cd32817d3349615d052882aee938b
+  sha256: 3d4db7d754f6e91169d65e2a705d1bd6422ecd0ef07e126a6e7433330f0bc16e
 
 build:
   number: 0
